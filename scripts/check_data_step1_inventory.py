@@ -179,9 +179,9 @@ log(f"\nMATLAB scripts found: {len(scripts)}; parameter lines saved: {len(par_df
 
 # %% ------------------------------------- Part B: Wind-noise diagnostics
 # Set these after reading Part A output if auto-detection picks the wrong item.
-NOISE_FILE = None    # e.g. "wind_noise_NIOT.wav"           [CONFIRM]
+NOISE_FILE = None    # e.g. "wind_noise_NIOT.wav"
 NOISE_VAR  = None    # variable name if the noise is inside a .mat file
-FS_NOISE   = None    # Hz; needed only if the file does not store it [CONFIRM]
+FS_NOISE   = None    # Hz; needed only if the file does not store it
 
 def find_noise():
     if NOISE_FILE:

@@ -68,11 +68,11 @@ CFG = dict(
     #           Pinger noise data.txt (man-made tonal source), data100–113.wav
     #           (undocumented). Re-include only after the data provider confirms.
     AMP=0.01, FC=5_000,
-    AM_FM=1_000,                            # [CONFIRM] AM rectangular gating rate (Hz)
-    BPSK_RB=1_000,                          # [CONFIRM] bit rate (bit/s)
-    OFDM_NFFT=256, OFDM_CP=64, OFDM_BAND=(4_000, 6_000),   # [CONFIRM] band
+    AM_FM=1_000,                            # AM rectangular gating rate (Hz)
+    BPSK_RB=1_000,                          # bit rate (bit/s)
+    OFDM_NFFT=256, OFDM_CP=64, OFDM_BAND=(4_000, 6_000),   # band
     BANDPASS={"AM": (1_000, 9_000),        # widened from 2–8 kHz: the gated AM signal
-              "BPSK": (3_000, 7_000),      #   lost energy in the N_SEG = 30 run [CONFIRM]
+              "BPSK": (3_000, 7_000),      #   lost energy in the N_SEG = 30 run
               "OFDM": (3_500, 6_500)},
     FIR_TAPS=129,                           # Hamming-window FIR, zero-phase (filtfilt)
     REAL_WAVELETS=["sym8", "db8", "coif5", "bior4.4", "rbio6.8"],

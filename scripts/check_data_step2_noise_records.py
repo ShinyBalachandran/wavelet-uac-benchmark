@@ -21,7 +21,7 @@ plt.rcParams.update({"font.family": "serif",
 CB = ["#0072B2", "#D55E00", "#009E73", "#CC79A7", "#E69F00", "#56B4E9", "#000000", "#999999"]
 
 # Sampling rates (Hz) for files that do not store their own rate.
-# Fill from the docx text printed in step 2.                          [CONFIRM]
+# Fill from the docx text printed in step 2.
 FS_MAP = {
     "wind_data_1.mat": 25000,          # from the data provider's sampling-rate sheet
     "wind_data_2.mat": 25000,

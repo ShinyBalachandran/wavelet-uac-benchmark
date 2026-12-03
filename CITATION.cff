@@ -1,11 +1,41 @@
 cff-version: 1.2.0
-message: "If you use this code, please cite the associated article."
-title: "Wavelet denoising vs band-pass filtering in real underwater ambient noise"
-version: 1.0.0
-date-released: 2026-11-03
+message: "If you use this code, please cite it using the metadata below, together with the associated article."
+title: "wavelet-uac-benchmark: wavelet denoising vs band-pass filtering in real underwater ambient noise"
+abstract: >-
+  Python code that benchmarks real-valued (DWT, SWT) and analytic complex (CWT: Morse, Morlet, Bump)
+  wavelet thresholding against band-pass filtering for on-off gated AM, BPSK and OFDM signals mixed
+  with seven real underwater ambient noise records at in-band SNRs from -20 to 5 dB.
+type: software
+version: 1.0.1
+date-released: 2026-12-03
 license: MIT
-authors:
-  - family-names: "Balachandran"
-    given-names: "Shiny"
-    orcid: "https://orcid.org/0009-0000-7480-2223"
 repository-code: "https://github.com/ShinyBalachandran/wavelet-uac-benchmark"
+keywords:
+  - underwater acoustic communication
+  - wavelet denoising
+  - continuous wavelet transform
+  - band-pass filtering
+  - scale-invariant SNR
+  - OFDM
+  - BPSK
+authors:
+  - family-names: "B"
+    given-names: "Shiny"
+    email: "flawsomeshiny03@gmail.com"
+    orcid: "https://orcid.org/0009-0000-7480-2223"
+    affiliation: "Department of Electronics and Communication Engineering, Vels Institute of Science, Technology, and Advanced Studies (VISTAS), Chennai, India"
+  - family-names: "P"
+    given-names: "Vijayalakshmi"
+    email: "viji.se@vistas.ac.in"
+    orcid: "https://orcid.org/0000-0002-7339-857X"
+    affiliation: "Department of Electronics and Communication Engineering, Vels Institute of Science, Technology, and Advanced Studies (VISTAS), Chennai, India"
+  - family-names: "M"
+    given-names: "Monisha"
+    email: "monisha.se@vistas.ac.in"
+    orcid: "https://orcid.org/0000-0003-4794-5565"
+    affiliation: "Department of Electronics and Communication Engineering, Vels Institute of Science, Technology, and Advanced Studies (VISTAS), Chennai, India"
+  - family-names: "V"
+    given-names: "Rajendran"
+    email: "director.ece@vistas.ac.in"
+    orcid: "https://orcid.org/0000-0002-6819-3991"
+    affiliation: "Department of Electronics and Communication Engineering, Vels Institute of Science, Technology, and Advanced Studies (VISTAS), Chennai, India"
