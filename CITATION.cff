@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the associated article."
+title: "Wavelet denoising vs band-pass filtering in real underwater ambient noise"
+version: 1.0.0
+date-released: 2026-11-03
+license: MIT
+authors:
+  - family-names: "[CONFIRM]"
+    given-names: "[CONFIRM]"
+    orcid: "https://orcid.org/[CONFIRM]"
+repository-code: "[CONFIRM: repository URL]"
