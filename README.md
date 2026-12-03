@@ -1,10 +1,8 @@
 # Wavelet denoising vs band-pass filtering in real underwater ambient noise
 
 Python code for the manuscript
-
-> *SNR-Dependent Benefit of High-Resolution Analytic CWT (Bump Wavelet) Denoising over Band-Pass
-> Filtering for On–Off Gated AM, BPSK and OFDM Signals in Real Underwater Ambient Noise*,
-> submitted to *Engineering Research Express*.
+SNR-Dependent Benefit of High-Resolution Analytic CWT (Bump Wavelet) Denoising over Band-Pass Filtering for On–Off Gated AM, BPSK and OFDM Signals in Real Underwater Ambient Noise
+(manuscript under review).
 
 **Authors:** Shiny B, Vijayalakshmi P\*, M. Monisha and Rajendran V  
 Department of Electronics and Communication Engineering, Vels Institute of Science, Technology, and Advanced Studies (VISTAS), Chennai, India  
