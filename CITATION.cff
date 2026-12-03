@@ -5,7 +5,7 @@ version: 1.0.0
 date-released: 2026-11-03
 license: MIT
 authors:
-  - family-names: "[CONFIRM]"
-    given-names: "[CONFIRM]"
-    orcid: "https://orcid.org/[CONFIRM]"
-repository-code: "[CONFIRM: repository URL]"
+  - family-names: "Balachandran"
+    given-names: "Shiny"
+    orcid: "https://orcid.org/0009-0000-7480-2223"
+repository-code: "https://github.com/ShinyBalachandran/wavelet-uac-benchmark"
